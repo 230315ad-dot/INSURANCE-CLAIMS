@@ -1,0 +1,10 @@
+Django>=4.2,<5.0
+djangorestframework>=3.14
+# psycopg2-binary  # Uncomment when PostgreSQL is installed
+xgboost>=2.1
+shap>=0.46
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.5
+openpyxl>=3.1
+django-cors-headers>=4.3
